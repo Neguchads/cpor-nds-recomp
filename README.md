@@ -1,8 +1,18 @@
-# Castlevania: Portrait of Ruin Recompiled
+# Castlevania: Portrait of Ruin — Recompiled
+
+<p align="center"><img src="assets/hero.svg" alt="Castlevania: Portrait of Ruin — Recompiled" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/Neguchads/cpor-nds-recomp/tree/development"><img src="https://img.shields.io/badge/Development-active-8b2c43?style=for-the-badge" alt="Development"></a>
+  <a href="https://github.com/Neguchads/cpor-nds-recomp/releases"><img src="https://img.shields.io/badge/Release-experimental-34495e?style=for-the-badge" alt="Experimental release"></a>
+  <a href="https://github.com/Neguchads/cpor-nds-recomp/pulls"><img src="https://img.shields.io/badge/Contribute-pull%20requests-5865f2?style=for-the-badge" alt="Pull requests"></a>
+</p>
 
 **Windows x64 · Nintendo DS · Experimental**
 
 **[Português](#português)** | **[English](#english)**
+
+[Setup](docs/SETUP.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Releases](https://github.com/Neguchads/cpor-nds-recomp/releases)
 
 ## Português
 
@@ -10,7 +20,7 @@ Projeto de recompilação estática de *Castlevania: Portrait of Ruin* para Wind
 
 ### Instalação
 
-1. Instale Git, Python 3 e Visual Studio 2022 Build Tools com **Desktop development with C++**, Windows SDK e CMake.
+1. Instale Git, Python 3.11 ou posterior, LLVM com `clang` e `clang++` no PATH e Visual Studio 2022 Build Tools com **Desktop development with C++**, Windows SDK e CMake.
 2. Baixe o pacote Windows x64 em [Releases](https://github.com/Neguchads/cpor-nds-recomp/releases).
 3. No RecompLauncher, adicione a pasta extraída como build de desenvolvimento ou instale pelo catálogo quando a entrada estiver disponível.
 4. Selecione sua ROM USA ACBE e execute a preparação. A primeira preparação baixa as ferramentas fixadas e compila o runner localmente.
@@ -30,7 +40,7 @@ Static recompilation project for *Castlevania: Portrait of Ruin* on Windows. Set
 
 ### Installation
 
-Install Git, Python 3 and Visual Studio 2022 Build Tools with the C++ desktop workload, Windows SDK and CMake. Download the Windows x64 package from [Releases](https://github.com/Neguchads/cpor-nds-recomp/releases), extract it, and add it as a development build in RecompLauncher. Select your ROM and run setup, then press Play. Catalog availability depends on the launcher listing.
+Install Git, Python 3.11 or later, LLVM with `clang` and `clang++` on PATH, and Visual Studio 2022 Build Tools with the C++ desktop workload, Windows SDK and CMake. Download the Windows x64 package from [Releases](https://github.com/Neguchads/cpor-nds-recomp/releases), extract it, and add it as a development build in RecompLauncher. Select your ROM and run setup, then press Play. Catalog availability depends on the launcher listing.
 
 Setup requires internet access and disk space for dependencies and compilation. Saves and logs are stored in `recompdata`. See [setup and controls](docs/SETUP.md).
 

@@ -1,0 +1,42 @@
+diff --git a/runner/src/frontend.cpp b/runner/src/frontend.cpp
+index 7e589e1..a3e5d5c 100644
+--- a/runner/src/frontend.cpp
++++ b/runner/src/frontend.cpp
+@@ -2737,7 +2737,7 @@ int nds_run_interactive_frontend(const NdsFrontendOptions& initial_options) {
+     RuntimeMenuState runtime_menu_state{&options, &running, false};
+     static const RecompRuntimeUiItem runtime_menu_items[] = {
+         {kRuntimeMouseSensitivityKey, "Input", "Mouse sensitivity",
+-         "Prime Controls relative aim speed.",
++         "Adjust relative aim speed.",
+          RECOMP_RUNTIME_UI_INT, 10, 400, 1, nullptr, 0, nullptr},
+         {kRuntimeResumeKey, "System", "Resume game",
+          "Close settings and return to the game.",
+@@ -2747,7 +2747,7 @@ int nds_run_interactive_frontend(const NdsFrontendOptions& initial_options) {
+          RECOMP_RUNTIME_UI_ACTION, 0, 0, 0, nullptr, 0, nullptr},
+     };
+     RecompRuntimeUiConfig runtime_menu_config{};
+-    runtime_menu_config.title = "Metroid Prime Hunters";
++    runtime_menu_config.title = "Castlevania: Portrait of Ruin";
+     runtime_menu_config.subtitle = "Runtime Settings";
+     runtime_menu_config.items = runtime_menu_items;
+     runtime_menu_config.item_count =
+@@ -4750,15 +4750,15 @@ int nds_run_interactive_frontend(const NdsFrontendOptions& initial_options) {
+             const std::string fps_text =
+                 std::to_string(fps).substr(0, 4) + " FPS";
+             const std::string top_title = !savestate_notice.empty()
+-                ? "ndsrecomp - " + savestate_notice
++                ? "Castlevania: Portrait of Ruin - " + savestate_notice
+                 : presentation.separate
+-                ? "ndsrecomp - Top Screen - " + fps_text
+-                : "ndsrecomp firmware preview - " + fps_text;
++                ? "Castlevania: Portrait of Ruin - Top Screen - " + fps_text
++                : "Castlevania: Portrait of Ruin - " + fps_text;
+             SDL_SetWindowTitle(presentation.windows[0],
+                                top_title.c_str());
+             if (presentation.separate) {
+                 const std::string bottom_title =
+-                    "ndsrecomp - Bottom Screen - " + fps_text;
++                    "Castlevania: Portrait of Ruin - Bottom Screen - " + fps_text;
+                 SDL_SetWindowTitle(presentation.windows[1],
+                                    bottom_title.c_str());
+             }

@@ -1,0 +1,30 @@
+diff --git a/runner/CMakeLists.txt b/runner/CMakeLists.txt
+index 3d58027..5364482 100644
+--- a/runner/CMakeLists.txt
++++ b/runner/CMakeLists.txt
+@@ -1,4 +1,9 @@
+ cmake_minimum_required(VERSION 3.20)
++
++# Windows CRT supplies math functions without a separate libm.
++if(WIN32)
++  add_library(m INTERFACE)
++endif()
+ project(nds_runner VERSION 0.6.12 LANGUAGES C CXX)
+ 
+ include("${CMAKE_CURRENT_LIST_DIR}/../cmake/NdsBuildProfile.cmake")
+@@ -477,6 +482,7 @@ target_include_directories(nds_banks PRIVATE
+     ${NDS_SM64DS_BANK_DIR}
+     ${TITLE_GROUP_DIRS})
+ endif()
++if(NOT MSVC)
+ set_source_files_properties(
+     ${GEN}/arm9_bios.c ${GEN}/arm9_bios_dispatch.c
+     ${GEN}/arm7_bios.c ${GEN}/arm7_bios_dispatch.c
+@@ -487,6 +493,7 @@ set_source_files_properties(
+     ${SM64DS_BANK_SOURCES}
+     ${TITLE_BANK_SOURCES}
+     PROPERTIES COMPILE_OPTIONS "-Wno-unused-variable;-Wno-unused-but-set-variable")
++endif()
+ if(SM64DS_BANK_SOURCES AND NOT MSVC)
+     # Game banks are on the hot path (the ARM7 runtime-RAM bank carries the
+     # sound engine); boot correctness is gate-proven (G1/G2/G3), so compile
