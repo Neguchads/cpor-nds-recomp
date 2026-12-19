@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Castlevania Portrait of Ruin Recompiled">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#130e18"/>
+      <stop offset=".55" stop-color="#421629"/>
+      <stop offset="1" stop-color="#130e18"/>
+    </linearGradient>
+    <pattern id="lines" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 28 28 0" stroke="#e6b778" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v310H0z"/>
+  <path fill="url(#lines)" d="M0 0h1200v310H0z"/>
+  <path d="M24 24h1152v262H24zM38 38h1124v234H38z" fill="none" stroke="#bd8a52" stroke-opacity=".7"/>
+  <g fill="none" stroke="#bd8a52" stroke-opacity=".5">
+    <path d="M48 245 115 78 182 245M69 245l46-121 46 121M1018 245l67-167 67 167M1039 245l46-121 46 121"/>
+    <path d="M70 245h90m-45-167V57m925 188h90m-45-167V57"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="600" y="104" fill="#e3bb80" font-family="Georgia,serif" font-size="23" letter-spacing="8">CASTLEVANIA</text>
+    <text x="600" y="177" fill="#fff0d5" font-family="Georgia,serif" font-weight="bold" font-size="62">Portrait of Ruin</text>
+    <path d="M385 197h430" stroke="#bd8a52"/>
+    <text x="600" y="232" fill="#e3bb80" font-family="sans-serif" font-size="17" letter-spacing="5">RECOMPILED · NINTENDO DS</text>
+  </g>
+</svg>

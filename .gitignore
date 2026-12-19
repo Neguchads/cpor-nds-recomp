@@ -1,0 +1,16 @@
+CPOR.exe
+*.nds
+*.sav
+*.dsv
+*.nss
+*.bin
+*.exe
+*.dll
+*.zip
+build/
+generated/
+recompdata/
+__pycache__/
+*.pyc
+.vs/
+.env

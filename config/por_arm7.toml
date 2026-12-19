@@ -1,0 +1,19 @@
+# por_arm7.toml - recompile config for Castlevania: Portrait of Ruin ARM7.
+# Gerado com base no cabecalho da ROM ACBE.
+
+[program]
+name         = "Castlevania: Portrait of Ruin ARM7"
+id           = "por_arm7"
+cpu          = "arm7"
+isa          = "armv4t"
+load_address = 0x02380000
+size         = 0x000286B0
+entry_pc     = 0x02380000
+
+[identity]
+sha1 = "461064DFADCCFE3A39A149B8719A11949A7D9D86"
+
+[[entry_point]]
+addr = 0x02380000
+mode = "arm"
+name = "_start"

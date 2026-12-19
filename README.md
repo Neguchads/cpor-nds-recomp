@@ -1,0 +1,49 @@
+# Castlevania: Portrait of Ruin — Recompiled
+
+<p align="center"><img src="assets/hero.svg" alt="Castlevania: Portrait of Ruin — Recompiled" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/Neguchads/cpor-nds-recomp/tree/development"><img src="https://img.shields.io/badge/Development-active-8b2c43?style=for-the-badge" alt="Development"></a>
+  <a href="https://github.com/Neguchads/cpor-nds-recomp/releases"><img src="https://img.shields.io/badge/Release-experimental-34495e?style=for-the-badge" alt="Experimental release"></a>
+  <a href="https://github.com/Neguchads/cpor-nds-recomp/pulls"><img src="https://img.shields.io/badge/Contribute-pull%20requests-5865f2?style=for-the-badge" alt="Pull requests"></a>
+</p>
+
+**Windows x64 · Nintendo DS · Experimental**
+
+**[Português](#português)** | **[English](#english)**
+
+[Setup](docs/SETUP.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Releases](https://github.com/Neguchads/cpor-nds-recomp/releases)
+
+## Português
+
+Projeto de recompilação estática de *Castlevania: Portrait of Ruin* para Windows. A preparação gera o código do jogo no computador do jogador a partir de sua própria ROM USA ACBE, revisão 0.
+
+### Instalação
+
+1. Instale Git, Python 3.11 ou posterior, LLVM com `clang` e `clang++` no PATH e Visual Studio 2022 Build Tools com **Desktop development with C++**, Windows SDK e CMake.
+2. Baixe o pacote Windows x64 em [Releases](https://github.com/Neguchads/cpor-nds-recomp/releases).
+3. No RecompLauncher, adicione a pasta extraída como build de desenvolvimento ou instale pelo catálogo quando a entrada estiver disponível.
+4. Selecione sua ROM USA ACBE e execute a preparação. A primeira preparação baixa as ferramentas fixadas e compila o runner localmente.
+5. Pressione Play. Use F1 para abrir o menu.
+
+O processo requer internet e espaço em disco para as dependências e os arquivos de compilação. Saves e logs ficam em `recompdata`. Consulte [preparação e controles](docs/SETUP.md).
+
+### Estado
+
+Gameplay básico, save e recarga foram verificados em uma build experimental local. Uma cena oculta registrou 59,823 FPS por 76,309 segundos. A campanha completa até os créditos e o desempenho em outras áreas seguem em avaliação. A preparação do pacote foi concluída e uma sessão oculta da build de release chegou ao título em 10.800 quadros. Gameplay e desempenho da build de release ainda precisam de validação adicional.
+
+Este projeto não inclui ROMs, saves nem código do jogo pré compilado. Veja [arquitetura e limites](docs/SETUP.md) e [histórico](CHANGELOG.md).
+
+## English
+
+Static recompilation project for *Castlevania: Portrait of Ruin* on Windows. Setup generates game code locally from your own USA ACBE revision 0 ROM.
+
+### Installation
+
+Install Git, Python 3.11 or later, LLVM with `clang` and `clang++` on PATH, and Visual Studio 2022 Build Tools with the C++ desktop workload, Windows SDK and CMake. Download the Windows x64 package from [Releases](https://github.com/Neguchads/cpor-nds-recomp/releases), extract it, and add it as a development build in RecompLauncher. Select your ROM and run setup, then press Play. Catalog availability depends on the launcher listing.
+
+Setup requires internet access and disk space for dependencies and compilation. Saves and logs are stored in `recompdata`. See [setup and controls](docs/SETUP.md).
+
+### Status
+
+Basic gameplay and save reload were verified in a local experimental build. Full campaign completion and performance in other areas remain under evaluation. The package was built on Windows and a hidden 10,800-frame session reached the title. Further gameplay and performance validation of this release build remains pending. No ROM or generated game code is included.
