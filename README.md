@@ -1,6 +1,6 @@
 # Castlevania: Portrait of Ruin — Recompiled
 
-<p align="center"><img src="assets/hero.svg" alt="Castlevania: Portrait of Ruin — Recompiled" width="100%"></p>
+<p align="center"><a href="https://www.steamgriddb.com/game/5248742"><img src="https://cdn2.steamgriddb.com/hero/38a05157b309e18c4fc4350271cf1efa.png" alt="Castlevania: Portrait of Ruin — SteamGridDB" width="100%"></a></p>
 
 <p align="center">
   <a href="https://github.com/Neguchads/cpor-nds-recomp/tree/development"><img src="https://img.shields.io/badge/Development-active-8b2c43?style=for-the-badge" alt="Development"></a>
@@ -9,6 +9,10 @@
 </p>
 
 **Windows x64 · Nintendo DS · Experimental**
+
+<p align="center"><a href="https://www.steamgriddb.com/game/5248742"><img src="https://cdn2.steamgriddb.com/grid/b5254c660f67de7c7ab54eb588f4fdb7.jpg" alt="Castlevania: Portrait of Ruin cover" width="150"></a></p>
+
+Artwork via [SteamGridDB](https://www.steamgriddb.com/game/5248742). All game artwork belongs to its respective rights holders.
 
 **[Português](#português)** | **[English](#english)**
 
