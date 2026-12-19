@@ -1,0 +1,16 @@
+[program]
+name = "Castlevania: POR ARM9 overlay 032"
+id = "por_arm9_overlay_032_022E01A0"
+cpu = "arm9"
+isa = "armv5te"
+load_address = 0x022E01A0
+size = 2016
+entry_pc = 0x022E01A0
+
+[identity]
+sha1 = "6add822fb1e65c506b0ba0f632f550fd63ea5c89"
+
+[[entry_point]]
+addr = 0x022E01A0
+mode = "arm"
+name = "overlay_entry"
