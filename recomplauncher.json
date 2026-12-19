@@ -11,22 +11,29 @@
       "formats": [
         {
           "type": "file",
-          "extensions": ["nds"]
+          "extensions": [
+            "nds"
+          ]
         }
       ],
       "check": {
-        "ids": ["ACBE"]
+        "ids": [
+          "ACBE"
+        ]
       },
       "dumps": [
         {
           "name": "USA (ACBE)",
-          "size": 67108864
+          "size": 67108864,
+          "crc32": "96df4c4d"
         }
       ]
     }
   ],
   "start": {
-    "program": ["CPOR.exe"],
+    "program": [
+      "CPOR.exe"
+    ],
     "args": [
       "--play",
       "--game={input:game}",
@@ -34,10 +41,18 @@
     ]
   },
   "prepare": {
-    "program": ["CPOR.exe"],
-    "args": ["--prepare", "--game={input:game}", "--data={data}"],
+    "program": [
+      "CPOR.exe"
+    ],
+    "args": [
+      "--prepare",
+      "--game={input:game}",
+      "--data={data}"
+    ],
     "label": "Build from your ROM",
-    "done": ["{data}/active-build.json"]
+    "done": [
+      "{data}/active-build.json"
+    ]
   },
   "saves": [
     "{data}/saves/portrait-of-ruin.sav",
@@ -45,9 +60,21 @@
     "{data}/run/savestates"
   ],
   "folders": {
-    "saves": [{"path": "{data}/saves"}],
-    "logs": [{"path": "{data}/logs"}],
-    "screenshots": [{"path": "{data}/screenshots"}]
+    "saves": [
+      {
+        "path": "{data}/saves"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/logs"
+      }
+    ],
+    "screenshots": [
+      {
+        "path": "{data}/screenshots"
+      }
+    ]
   },
   "system": {
     "windows": {

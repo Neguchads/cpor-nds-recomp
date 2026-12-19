@@ -6,4 +6,4 @@
 - Incluída configuração para RecompLauncher e registro de sessões.
 - Adicionados pontos de entrada para ARM7, ARM9 e overlays selecionados.
 
-Esta versão é experimental. A campanha completa e a validação do pacote permanecem em andamento.
+Esta versão é experimental. A preparação Windows e a inicialização até o título foram verificadas. A campanha completa e o desempenho da build pública permanecem em avaliação.

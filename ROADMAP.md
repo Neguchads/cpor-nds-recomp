@@ -4,8 +4,8 @@
 | --- | --- |
 | Preparação da ROM USA e geração local | Implementada |
 | Gameplay básico e save | Verificados na build experimental de desenvolvimento |
-| Pacote e RecompLauncher | Preparação em validação |
-| F1 e desempenho em outras áreas | Validação pendente |
+| Pacote e RecompLauncher | Preparação Windows concluída e manifesto reconhecido localmente |
+| F1 em execução e desempenho em outras áreas | Validação pendente |
 | Campanha até os créditos | Pendente |
 | Release estável | Pendente de validação da campanha e regressões |
 

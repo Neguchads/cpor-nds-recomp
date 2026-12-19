@@ -42,6 +42,9 @@ def main():
     manifest = json.loads((root / 'recomplauncher.json').read_text(encoding='utf-8-sig'))
     if manifest['start']['program'] != ['CPOR.exe'] or manifest['prepare']['program'] != ['CPOR.exe']:
         raise SystemExit('Unexpected launcher program')
+    for dump in manifest['inputs'][0]['dumps']:
+        if not re.fullmatch(r'[0-9a-fA-F]{8}', dump.get('crc32', '')):
+            raise SystemExit('Invalid dump CRC32')
     print(f'Package verified: {len(FILES)} files')
 
 
