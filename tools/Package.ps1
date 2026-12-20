@@ -1,3 +1,8 @@
+param(
+    [ValidatePattern('^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$')]
+    [string]$Version = '0.1.0-alpha.2'
+)
+
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $output = Join-Path $root 'build/package'
@@ -21,6 +26,6 @@ try {
 } finally { Pop-Location }
 & py.exe -3 (Join-Path $output 'tools/verify_package.py') $output
 if ($LASTEXITCODE -ne 0) { throw 'Package verification failed.' }
-$zip = Join-Path $root 'build/CPOR-v0.1.0-alpha.1-Windows-x64.zip'
+$zip = Join-Path $root "build/CPOR-v$Version-Windows-x64.zip"
 Compress-Archive -Path (Join-Path $output '*') -DestinationPath $zip
 Get-FileHash -LiteralPath $zip -Algorithm SHA256
