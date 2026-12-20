@@ -2,7 +2,7 @@ name: Package validation
 
 on:
   push:
-    branches: [main, development, tests]
+    branches: [main, dev, tests]
   pull_request:
 
 permissions:

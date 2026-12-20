@@ -3,7 +3,7 @@
 <p align="center"><a href="https://www.steamgriddb.com/game/5248742"><img src="https://cdn2.steamgriddb.com/hero/38a05157b309e18c4fc4350271cf1efa.png" alt="Castlevania: Portrait of Ruin — SteamGridDB" width="100%"></a></p>
 
 <p align="center">
-  <a href="https://github.com/Neguchads/cpor-nds-recomp/tree/development"><img src="https://img.shields.io/badge/Development-active-8b2c43?style=for-the-badge" alt="Development"></a>
+  <a href="https://github.com/Neguchads/cpor-nds-recomp/tree/dev"><img src="https://img.shields.io/badge/Development-active-8b2c43?style=for-the-badge" alt="Development"></a>
   <a href="https://github.com/Neguchads/cpor-nds-recomp/releases"><img src="https://img.shields.io/badge/Release-experimental-34495e?style=for-the-badge" alt="Experimental release"></a>
   <a href="https://github.com/Neguchads/cpor-nds-recomp/pulls"><img src="https://img.shields.io/badge/Contribute-pull%20requests-5865f2?style=for-the-badge" alt="Pull requests"></a>
 </p>
