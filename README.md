@@ -34,7 +34,7 @@ O processo requer internet e espaço em disco para as dependências e os arquivo
 
 ### Estado
 
-Gameplay básico, save e recarga foram verificados em uma build experimental local. Uma cena oculta registrou 59,823 FPS por 76,309 segundos. A campanha completa até os créditos e o desempenho em outras áreas seguem em avaliação. A preparação do pacote foi concluída e uma sessão oculta da build de release chegou ao título em 10.800 quadros. Gameplay e desempenho da build de release ainda precisam de validação adicional. A ficha do RecompLauncher foi recebida para análise; o projeto ainda não consta no catálogo.
+Gameplay básico, save e recarga foram verificados em uma build experimental local. Uma cena oculta registrou 59,823 FPS por 76,309 segundos. A campanha completa até os créditos e o desempenho em outras áreas seguem em avaliação. A pré-release experimental [v0.1.0-alpha.2](https://github.com/Neguchads/cpor-nds-recomp/releases/tag/v0.1.0-alpha.2) está disponível para Windows x64. Esta versão atualiza documentação e empacotamento, sem alteração de gameplay ou desempenho. Uma sessão oculta da build de release chegou ao título em 10.800 quadros; gameplay e desempenho dessa build ainda precisam de validação adicional. A ficha do RecompLauncher foi recebida para análise; o projeto ainda não consta no catálogo.
 
 Este projeto não inclui ROMs, saves nem código do jogo pré compilado. Veja [arquitetura e limites](docs/SETUP.md) e [histórico](CHANGELOG.md).
 
@@ -50,4 +50,5 @@ Setup requires internet access and disk space for dependencies and compilation. 
 
 ### Status
 
-Basic gameplay and save reload were verified in a local experimental build. Full campaign completion and performance in other areas remain under evaluation. The package was built on Windows and a hidden 10,800-frame session reached the title. Further gameplay and performance validation of this release build remains pending. The RecompLauncher submission was received for review; the project is not listed in the catalog yet. No ROM or generated game code is included.
+Basic gameplay and save reload were verified in a local experimental build. Full campaign completion and performance in other areas remain under evaluation. Experimental prerelease [v0.1.0-alpha.2](https://github.com/Neguchads/cpor-nds-recomp/releases/tag/v0.1.0-alpha.2) is available for Windows x64. It updates documentation and packaging, with no gameplay or performance changes. A hidden 10,800-frame session reached the title; further gameplay and performance validation of this release build remains pending. The RecompLauncher submission was received for review; the project is not listed in the catalog yet. No ROM or generated game code is included.
+
