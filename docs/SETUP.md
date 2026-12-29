@@ -12,6 +12,8 @@ O script exige acesso à internet durante a instalação das dependências. A pr
 
 Selecione a ROM no RecompLauncher, prepare e pressione Play. F1 abre o menu. Os controles padrão estão em `game.toml`. Saves ficam em `recompdata/saves` e logs de cada execução em `recompdata/logs`.
 
+Antes de extrair um ZIP baixado pelo navegador, confira o SHA-256 publicado e o resultado do portão de segurança da release. Se o Windows marcar o ZIP como vindo da Internet, use **Propriedades → Desbloquear** no ZIP verificado e só então extraia. Não altere a política de execução do PowerShell. Em `RemoteSigned`, um `Session.ps1` com marca de Internet e sem assinatura digital será bloqueado pelo Windows. Consulte também [portão de segurança do release](RELEASE_SECURITY_GATE.md).
+
 Para preparar sem o launcher, execute `CPOR.exe --prepare --game="caminho/rom.nds" --data="caminho/dados"`. Use `--play` com os mesmos argumentos para iniciar. A preparação cria uma nova build e só atualiza a seleção ativa após concluir.
 
 ## Desenvolvimento

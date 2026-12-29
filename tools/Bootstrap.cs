@@ -18,7 +18,7 @@ internal static class Bootstrap
         if (mode == null || String.IsNullOrEmpty(game) || String.IsNullOrEmpty(data)) return 2;
         string root = AppDomain.CurrentDomain.BaseDirectory;
         var info = new ProcessStartInfo("powershell.exe",
-            "-NoLogo -NoProfile -ExecutionPolicy Bypass -File \"" +
+            "-NoLogo -NoProfile -File \"" +
             Path.Combine(root, "tools", "Session.ps1") + "\"");
         info.UseShellExecute = false;
         info.EnvironmentVariables.Remove("PSModulePath");
