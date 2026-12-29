@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Removed the bootstrapper's automatic PowerShell execution-policy bypass and added package checks against policy overrides.
+- Documented hash/scan verification and the Windows unblock step for a verified downloaded archive.
+
 ## 0.1.0-alpha.2
 
 - A geração do pacote aceita uma versão e cria um ZIP Windows com nome versionado.
