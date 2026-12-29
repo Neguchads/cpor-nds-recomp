@@ -10,7 +10,7 @@ if (Test-Path -LiteralPath $output) { throw 'Choose a clean checkout before pack
 New-Item -ItemType Directory -Path $output | Out-Null
 $items = @('assets/hero.svg', 'ROADMAP.md', 'CONTRIBUTING.md', 'NOTICE.md', 'licenses/ndsrecomp-LICENSE.txt', 'licenses/GPL-3.0.txt', 'licenses/libslirp-COPYRIGHT.txt',
     'config/por_arm7.toml', 'config/por_arm9.toml', 'docs/SETUP.md', 'patches/ndsrecomp-msvc.patch', 'patches/ndsrecomp-windows.patch', 'patches/ndsrecomp-cpor-ui.patch',
-    'tools/Bootstrap.cs', 'tools/Session.ps1', 'tools/generate_banks.py', 'tools/verify_package.py', 'tools/Package.ps1',
+    'tools/Bootstrap.cs', 'tools/Session.ps1', 'tools/generate_banks.py', 'tools/verify_package.py', 'tools/Package.ps1', 'docs/RELEASE_SECURITY_GATE.md',
     'game.toml', 'recomplauncher.json', 'README.md', 'CHANGELOG.md')
 foreach ($id in 26..39) { $items += ('config/por_arm9_overlay_{0:D3}_022E01A0.toml' -f $id) }
 foreach ($item in $items) {
